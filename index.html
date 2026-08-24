@@ -11,7 +11,7 @@
             <input type="text", id="text_op">
         </form>
         <button type="submit" name="button" onclick="calcula()"> Calcular</button>
-        <h3 class="resultado"></h3>
+        <h3 id="resultado"></h3>
     </body>
 </head>
 </html>
@@ -20,7 +20,7 @@
     function calcula(){
         a = document.getElementById("text_op").value; 
         resultado = eval(a);
-        inneRes = document.getElementsByClassName("resultado");
-        inneRes.innerHTML = 4;  
+        inneRes = document.getElementBtId("resultado");
+        inneRes.innerHTML = resultado ;  
     }
 </script>
