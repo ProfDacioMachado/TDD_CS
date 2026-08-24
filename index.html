@@ -1,10 +1,25 @@
+
 <html>
-<head> 
-<title> 
-Aqui jás uma página
-</title> 
-</head> 
-<body> 
-Faleceu! 
-</body> 
-</html> 
+<head>
+    <title>
+        Calculadora TDD
+    </title>
+
+    <body>
+        <h1> Calculadora TDD da melhor turma </h1>
+        <form>
+            <input type="text", id="text_op">
+            <button name="button" onclick="calcula()"></button>
+            <h3 class="resultado"></h3>
+        </form>
+    </body>
+</head>
+</html>
+
+<script>
+    function calcula(){
+        a = document.getElementById("text_op").value; 
+        resultado = eval(a);
+        document.getElementsByClassName("resultado").innerHTML = resultado; 
+    }
+</script>
